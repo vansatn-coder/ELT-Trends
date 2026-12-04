@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Điểm Tin Dạy & Học Ngoại Ngữ VN | ELT & Language Policy Digest</title>
+  <meta name="description" content="Tổng hợp chính sách, khảo thí & xu hướng giảng dạy ngoại ngữ tại Việt Nam — tóm tắt gọn trong 3 ý cốt lõi." />
+  <meta name="theme-color" content="#1a73e8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Điểm Tin ELT VN" />
+
+  <!-- Embedded SVG App Icon for iOS/Android Home Screen -->
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%231a73e8'/%3E%3Ccircle cx='256' cy='256' r='160' fill='none' stroke='%23ffffff' stroke-width='28'/%3E%3Cpath d='M96 256h320M256 96c44 48 68 104 68 160s-24 112-68 160M256 96c-44 48-68 104-68 160s24 112 68 160' fill='none' stroke='%23ffffff' stroke-width='24'/%3E%3Ccircle cx='392' cy='128' r='44' fill='%23f4b400'/%3E%3C/svg%3E" />
+
+  <!-- Embedded Web App Manifest for PWA installation -->
+  <link rel="manifest" id="pwa-manifest" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#1a73e8',
+              blueDark: '#1557b0',
+              green: '#0f9d58',
+              amber: '#f4b400',
+              surface: '#f8fafc',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    .card-hover {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -3px rgba(15, 23, 42, 0.04);
+      border-color: #cbd5e1;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Top Accent Strip -->
+  <div class="h-1.5 w-full bg-gradient-to-r from-[#1a73e8] via-[#0f9d58] to-[#f4b400]"></div>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Title & Branding -->
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-[#1a73e8] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <!-- Globe / Language Icon -->
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">
+                Điểm Tin Dạy &amp; Học Ngoại Ngữ VN
+              </h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-[#1a73e8] border border-blue-200">
+                ELT Digest
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Tổng hợp chính sách, khảo thí &amp; xu hướng giảng dạy ngoại ngữ — tóm tắt gọn trong 3 ý cốt lõi
+            </p>
+          </div>
+        </div>
+
+        <!-- Action Controls & Live Data Status -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-2.5">
+          <!-- Connection Status Pill -->
+          <div id="source-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200">
+            <span id="status-dot" class="w-2 h-2 rounded-full bg-amber-500"></span>
+            <span id="status-text">Dữ liệu mẫu</span>
+          </div>
+
+          <!-- Refresh Button (shown when connected to Google Sheets) -->
+          <button id="btn-refresh-sheet" onclick="refreshFromGoogleSheets()" title="Tải lại dữ liệu từ Google Sheets"
+            class="hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 transition cursor-pointer">
+            <svg id="refresh-icon" class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span class="hidden sm:inline">Làm mới</span>
+          </button>
+
+          <!-- Quick Add / Compose Row Button -->
+          <button onclick="openModal('modal-quick-add')"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 shadow-2xs transition cursor-pointer">
+            <svg class="w-4 h-4 text-[#0f9d58]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+            <span>Thêm tin nhanh</span>
+          </button>
+
+          <!-- Configure Google Sheets Button -->
+          <button onclick="openModal('modal-sheets-config')"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-[#1a73e8] hover:bg-[#1557b0] shadow-xs transition cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span>Cấu hình Google Sheets</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sub-header Metadata Strip -->
+      <div class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+        <div class="flex items-center gap-3">
+          <span>Cập nhật gần nhất: <strong id="last-updated-time" class="font-semibold text-slate-700">08:20 — 04/12/2026</strong></span>
+          <span class="hidden sm:inline text-slate-300">|</span>
+          <span class="hidden sm:inline">Hiển thị: <strong id="visible-count" class="font-semibold text-slate-700">8</strong> / <span id="total-count">8</span> bản tin</span>
+        </div>
+        <button onclick="openModal('modal-pwa-guide')" class="text-[#1a73e8] hover:underline font-medium inline-flex items-center gap-1 cursor-pointer">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+          </svg>
+          <span>Lưu app về điện thoại / máy tính</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
+
+    <!-- Multi-dimensional Filter & Search Panel -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs mb-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5">
+        <!-- Search Input -->
+        <div class="md:col-span-5 relative">
+          <label for="search-input" class="block text-xs font-semibold text-slate-600 mb-1.5">Tìm kiếm từ khóa</label>
+          <div class="relative">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="search-input" type="text" placeholder="Ví dụ: lớp 1, VSTEP, Aptis, AI, chuẩn đầu ra..."
+              class="w-full pl-10 pr-9 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1a73e8]/30 focus:border-[#1a73e8] transition" />
+            <button id="clear-search-btn" onclick="clearSearch()" title="Xóa từ khóa"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter 1: Lĩnh vực (Category) -->
+        <div class="md:col-span-4">
+          <label for="filter-category" class="block text-xs font-semibold text-slate-600 mb-1.5">Lĩnh vực chuyên môn</label>
+          <select id="filter-category"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1a73e8]/30 focus:border-[#1a73e8] transition cursor-pointer">
+            <option value="all">Tất cả lĩnh vực</option>
+            <option value="Chính sách & Đề án">Chính sách &amp; Đề án</option>
+            <option value="Khảo thí & Chứng chỉ">Khảo thí &amp; Chứng chỉ (VSTEP/Aptis/IELTS)</option>
+            <option value="Phương pháp & Công nghệ AI">Phương pháp &amp; Công nghệ AI</option>
+            <option value="Chương trình & Giáo trình">Chương trình &amp; Giáo trình</option>
+            <option value="Đào tạo & Bồi dưỡng GV">Đào tạo &amp; Bồi dưỡng GV</option>
+          </select>
+        </div>
+
+        <!-- Filter 2: Cấp học / Đối tượng (Audience) -->
+        <div class="md:col-span-3">
+          <label for="filter-audience" class="block text-xs font-semibold text-slate-600 mb-1.5">Cấp học / Đối tượng</label>
+          <select id="filter-audience"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1a73e8]/30 focus:border-[#1a73e8] transition cursor-pointer">
+            <option value="all">Mọi đối tượng</option>
+            <option value="Tiểu học & Mầm non">Tiểu học &amp; Mầm non</option>
+            <option value="Phổ thông (THCS/THPT)">Phổ thông (THCS/THPT)</option>
+            <option value="Đại học & CĐ">Đại học &amp; CĐ</option>
+            <option value="Giáo viên & Giảng viên">Giáo viên &amp; Giảng viên</option>
+            <option value="Học sinh & Sinh viên">Học sinh &amp; Sinh viên</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Filter 3: Trạng thái (Status Pills) + Reset Filters -->
+      <div class="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2" id="status-filter-group">
+          <span class="text-xs font-semibold text-slate-500 mr-1">Trạng thái:</span>
+          <button data-status="all" onclick="setStatusFilter('all')"
+            class="status-pill active px-3 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer bg-slate-800 text-white shadow-2xs">
+            Tất cả trạng thái
+          </button>
+          <button data-status="Chính thức ban hành" onclick="setStatusFilter('Chính thức ban hành')"
+            class="status-pill px-3 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100">
+            ● Chính thức ban hành
+          </button>
+          <button data-status="Dự thảo / Đề xuất" onclick="setStatusFilter('Dự thảo / Đề xuất')"
+            class="status-pill px-3 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100">
+            ● Dự thảo / Đề xuất
+          </button>
+          <button data-status="Xu hướng & Nghiên cứu" onclick="setStatusFilter('Xu hướng & Nghiên cứu')"
+            class="status-pill px-3 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer bg-blue-50 text-[#1a73e8] border border-blue-200 hover:bg-blue-100">
+            ● Xu hướng &amp; Nghiên cứu
+          </button>
+        </div>
+
+        <button id="btn-reset-filters" onclick="resetAllFilters()"
+          class="hidden text-xs font-semibold text-rose-600 hover:text-rose-700 hover:underline inline-flex items-center gap-1 cursor-pointer">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Đặt lại bộ lọc</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Digest Cards Grid -->
+    <section id="cards-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <!-- Cards injected by JS -->
+    </section>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center my-6">
+      <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+      <h3 class="text-base font-bold text-slate-800">Không tìm thấy bản tin phù hợp</h3>
+      <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+        Thử thay đổi từ khóa tìm kiếm hoặc đặt lại các bộ lọc Lĩnh vực, Đối tượng và Trạng thái.
+      </p>
+      <button onclick="resetAllFilters()"
+        class="mt-4 px-4 py-2 rounded-xl text-sm font-semibold text-white bg-[#1a73e8] hover:bg-[#1557b0] transition cursor-pointer">
+        Hiển thị tất cả bản tin
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div>
+        <strong class="text-slate-700">Điểm Tin Dạy &amp; Học Ngoại Ngữ VN</strong> — Tổng hợp phục vụ công tác giảng dạy, khảo thí và nghiên cứu chuyên môn.
+      </div>
+      <div class="text-center sm:text-right">
+        Lưu ý: Luôn đối chiếu văn bản quy phạm pháp luật gốc trước khi áp dụng chính thức.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: CẤU HÌNH GOOGLE SHEETS (CSV LIVE SYNC)                       -->
+  <!-- ===================================================================== -->
+  <div id="modal-sheets-config" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full border border-slate-200 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-xl bg-emerald-50 text-[#0f9d58] flex items-center justify-center font-bold">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </span>
+          <h2 class="text-lg font-bold text-slate-900">Kết nối dữ liệu Google Sheets</h2>
+        </div>
+        <button onclick="closeModal('modal-sheets-config')" class="text-slate-400 hover:text-slate-600 p-1.5 rounded-lg cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 text-sm">
+        <!-- Step-by-step instructions -->
+        <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 space-y-2 text-slate-700">
+          <h3 class="font-bold text-[#1a73e8] text-xs uppercase tracking-wider">Quy trình 3 bước cập nhật tin không cần sửa code</h3>
+          <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm leading-relaxed">
+            <li>Tải tệp mẫu chuẩn bên dưới và nhập lên <strong>Google Sheets</strong> (<em>Tệp → Nhập</em>).</li>
+            <li>Trên Google Sheets, chọn <strong>Tệp (File) → Chia sẻ (Share) → Xuất bản lên web (Publish to web)</strong>.</li>
+            <li>Chọn trang tính chứa tin, đổi định dạng sang <strong>Giá trị được phân tách bằng dấu phẩy (.csv)</strong>, nhấn <strong>Xuất bản</strong> và dán đường link vào ô dưới đây.</li>
+          </ol>
+          <div class="pt-2">
+            <button onclick="downloadCsvTemplate()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-[#0f9d58] border border-emerald-300 hover:bg-emerald-50 shadow-2xs transition cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>Tải file mẫu Google Sheets (.csv)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- URL Input -->
+        <div>
+          <label for="sheet-csv-url" class="block text-xs font-bold text-slate-700 mb-1.5">
+            Đường dẫn CSV đã xuất bản từ Google Sheets
+          </label>
+          <input id="sheet-csv-url" type="url"
+            placeholder="https://docs.google.com/spreadsheets/d/e/.../pub?output=csv"
+            class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1a73e8]/30 focus:border-[#1a73e8]" />
+          <p class="text-xs text-slate-500 mt-1.5">
+            Cột chuẩn: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-[11px]">id, title, category, status, date, effective_date, point1, point2, point3, impact, audiences, source1_name, source1_url, source2_name, source2_url</code>
+          </p>
+        </div>
+
+        <!-- Feedback box inside modal -->
+        <div id="sheets-feedback" class="hidden rounded-xl p-3 text-xs font-medium"></div>
+      </div>
+
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <button onclick="resetToDemoData()"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-200/70 transition cursor-pointer">
+          Dùng dữ liệu mẫu mặc định
+        </button>
+        <div class="flex items-center gap-2">
+          <button onclick="closeModal('modal-sheets-config')"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 transition cursor-pointer">
+            Đóng
+          </button>
+          <button id="btn-save-sheet" onclick="connectGoogleSheet()"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-[#1a73e8] hover:bg-[#1557b0] shadow-xs transition cursor-pointer">
+            Kiểm tra &amp; Lưu kết nối
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: THÊM TIN NHANH / TẠO DÒNG DỮ LIỆU CHO GOOGLE SHEETS          -->
+  <!-- ===================================================================== -->
+  <div id="modal-quick-add" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full border border-slate-200 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Thêm bản tin nhanh (3 ý cốt lõi)</h2>
+          <p class="text-xs text-slate-500">Hiển thị ngay trên thiết bị này hoặc sao chép dòng chuẩn để dán vào Google Sheets</p>
+        </div>
+        <button onclick="closeModal('modal-quick-add')" class="text-slate-400 hover:text-slate-600 p-1.5 rounded-lg cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="quick-add-form" onsubmit="handleQuickAddSubmit(event)" class="p-6 overflow-y-auto space-y-4 text-sm">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Tiêu đề bản tin *</label>
+          <input name="title" required type="text" placeholder="Ví dụ: Bộ GD-ĐT công bố khung năng lực số cho giáo viên ngoại ngữ..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Lĩnh vực *</label>
+            <select name="category" class="w-full px-3 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]">
+              <option value="Chính sách & Đề án">Chính sách &amp; Đề án</option>
+              <option value="Khảo thí & Chứng chỉ">Khảo thí &amp; Chứng chỉ</option>
+              <option value="Phương pháp & Công nghệ AI">Phương pháp &amp; Công nghệ AI</option>
+              <option value="Chương trình & Giáo trình">Chương trình &amp; Giáo trình</option>
+              <option value="Đào tạo & Bồi dưỡng GV">Đào tạo &amp; Bồi dưỡng GV</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Trạng thái *</label>
+            <select name="status" class="w-full px-3 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]">
+              <option value="Chính thức ban hành">Chính thức ban hành</option>
+              <option value="Dự thảo / Đề xuất">Dự thảo / Đề xuất</option>
+              <option value="Xu hướng & Nghiên cứu">Xu hướng &amp; Nghiên cứu</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Thời điểm áp dụng</label>
+            <input name="effective_date" type="text" placeholder="Ví dụ: Từ năm học 2026–2027"
+              class="w-full px-3 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <label class="block text-xs font-bold text-slate-700">Tóm tắt cốt lõi (3 điểm chính) *</label>
+          <input name="point1" required type="text" placeholder="Ý 1: Quy định hoặc con số cốt lõi nhất..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+          <input name="point2" required type="text" placeholder="Ý 2: Phạm vi áp dụng, lộ trình hoặc điều kiện đi kèm..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+          <input name="point3" required type="text" placeholder="Ý 3: Điểm mới đáng chú ý so với quy định/thực tế trước đây..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Ý nghĩa thực tế (Tác động tới giáo viên / nhà trường / người học) *</label>
+          <textarea name="impact" required rows="2" placeholder="Nhận định ngắn gọn tác động trực tiếp..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]"></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Đối tượng liên quan (cách nhau dấu phẩy)</label>
+            <input name="audiences" type="text" value="Đại học & CĐ, Giáo viên & Giảng viên"
+              class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nguồn báo / Văn bản</label>
+            <input name="source1_name" type="text" placeholder="Ví dụ: Bộ GD-ĐT / Báo Giáo dục & Thời đại"
+              class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Link bài gốc (tùy chọn)</label>
+          <input name="source1_url" type="url" placeholder="https://..."
+            class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl focus:bg-white focus:outline-none focus:border-[#1a73e8]" />
+        </div>
+      </form>
+
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" onclick="copyQuickAddAsCsvRow()"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-[#0f9d58] bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2" />
+          </svg>
+          <span>Sao chép dòng dán vào Google Sheets</span>
+        </button>
+
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="closeModal('modal-quick-add')"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 transition cursor-pointer">
+            Hủy
+          </button>
+          <button type="submit" form="quick-add-form"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-[#1a73e8] hover:bg-[#1557b0] shadow-xs transition cursor-pointer">
+            Đăng lên bảng tin
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: HƯỚNG DẪN LƯU APP VỀ MÀN HÌNH CHÍNH (PWA)                    -->
+  <!-- ===================================================================== -->
+  <div id="modal-pwa-guide" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full border border-slate-200 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <h2 class="text-lg font-bold text-slate-900">Lưu ứng dụng về màn hình chính</h2>
+        <button onclick="closeModal('modal-pwa-guide')" class="text-slate-400 hover:text-slate-600 p-1.5 rounded-lg cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 text-sm text-slate-700">
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900 mb-1">1. iPhone / iPad (Safari)</h3>
+          <p class="text-xs leading-relaxed text-slate-600">
+            Mở trang bằng trình duyệt <strong>Safari</strong> → chạm biểu tượng <strong>Chia sẻ</strong> (ô vuông có mũi tên lên) → chọn <strong>Thêm vào Màn hình chính (Add to Home Screen)</strong> → nhấn <strong>Thêm</strong>.
+          </p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900 mb-1">2. Điện thoại Android (Chrome)</h3>
+          <p class="text-xs leading-relaxed text-slate-600">
+            Mở trang bằng <strong>Chrome</strong> → chạm biểu tượng <strong>3 chấm (⋮)</strong> ở góc trên bên phải → chọn <strong>Cài đặt ứng dụng</strong> hoặc <strong>Thêm vào màn hình chính</strong>.
+          </p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="font-bold text-slate-900 mb-1">3. Máy tính Windows / Mac (Chrome / Edge)</h3>
+          <p class="text-xs leading-relaxed text-slate-600">
+            Nhấn vào biểu tượng <strong>Cài đặt (màn hình có mũi tên tải xuống)</strong> ở góc phải thanh địa chỉ URL để mở như một ứng dụng độc lập.
+          </p>
+        </div>
+      </div>
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 text-right">
+        <button onclick="closeModal('modal-pwa-guide')"
+          class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-[#1a73e8] hover:bg-[#1557b0] cursor-pointer">
+          Đã hiểu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 max-w-sm">
+    <span class="w-2 h-2 rounded-full bg-[#0f9d58] shrink-0"></span>
+    <span id="toast-message">Đã sao chép tóm tắt!</span>
+  </div>
+
+  <!-- Hidden textarea for safe clipboard fallback inside iFrames -->
+  <textarea id="clipboard-helper" class="fixed -left-[9999px] top-0 opacity-0" aria-hidden="true"></textarea>
+
+  <script>
+    // =========================================================================
+    // 1. EMBEDDED PWA MANIFEST INITIALIZATION
+    // =========================================================================
+    (function initPwaManifest() {
+      try {
+        const manifest = {
+          name: "Điểm Tin Dạy & Học Ngoại Ngữ VN",
+          short_name: "Điểm Tin ELT",
+          description: "Tổng hợp chính sách, khảo thí & xu hướng giảng dạy ngoại ngữ — tóm tắt gọn trong 3 ý cốt lõi.",
+          start_url: window.location.href,
+          display: "standalone",
+          background_color: "#f8fafc",
+          theme_color: "#1a73e8",
+          icons: [
+            {
+              src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%231a73e8'/%3E%3Ccircle cx='256' cy='256' r='160' fill='none' stroke='%23ffffff' stroke-width='28'/%3E%3Cpath d='M96 256h320M256 96c44 48 68 104 68 160s-24 112-68 160M256 96c-44 48-68 104-68 160s24 112 68 160' fill='none' stroke='%23ffffff' stroke-width='24'/%3E%3Ccircle cx='392' cy='128' r='44' fill='%23f4b400'/%3E%3C/svg%3E",
+              sizes: "512x512",
+              type: "image/svg+xml",
+              purpose: "any maskable"
+            }
+          ]
+        };
+        const encoded = "data:application/manifest+json;charset=utf-8," + encodeURIComponent(JSON.stringify(manifest));
+        const linkEl = document.getElementById("pwa-manifest");
+        if (linkEl) linkEl.setAttribute("href", encoded);
+      } catch (e) {
+        console.warn("PWA manifest init skipped:", e);
+      }
+    })();
+
+    // =========================================================================
+    // 2. CURATED VIETNAMESE ELT & FOREIGN LANGUAGE POLICY SAMPLE DATA (8 CARDS)
+    // =========================================================================
+    const DEMO_DIGEST_ITEMS = [
+      {
+        id: "elt-01",
+        title: "Lộ trình triển khai Tiếng Anh là môn học bắt buộc từ lớp 1 trên toàn quốc",
+        category: "Chương trình & Giáo trình",
+        status: "Chính thức ban hành",
+        date: "03/12/2026 • 21:15",
+        effective_date: "Lộ trình từ năm học 2027–2028",
+        point1: "Chuyển đổi môn Tiếng Anh lớp 1 và lớp 2 từ tự chọn sang bắt buộc nhằm đảm bảo tính liên thông xuyên suốt từ lớp 1 đến lớp 12.",
+        point2: "Ưu tiên bố trí đủ biên chế giáo viên tiếng Anh tiểu học đạt chuẩn năng lực B2 (Bậc 4/6) và chuẩn hóa phòng học ngoại ngữ tương tác.",
+        point3: "Áp dụng linh hoạt theo điều kiện từng địa phương, có cơ chế hỗ trợ đặc thù về học liệu số và giáo viên thỉnh giảng cho vùng khó khăn.",
+        impact: "Các trường tiểu học cần rà soát ngay định mức giáo viên tiếng Anh và kế hoạch bồi dưỡng chuẩn năng lực sư phạm trước năm học 2027–2028.",
+        audiences: ["Tiểu học & Mầm non", "Giáo viên & Giảng viên", "Học sinh & Sinh viên"],
+        source1_name: "Báo Giáo dục & Thời đại",
+        source1_url: "https://giaoducthoidai.vn",
+        source2_name: "Cổng thông tin Bộ GD-ĐT",
+        source2_url: "https://moet.gov.vn"
+      },
+      {
+        id: "elt-02",
+        title: "Xu hướng chuẩn hóa đầu ra ngoại ngữ bậc Đại học bằng VSTEP và Aptis ESOL thay thế xét chứng chỉ đơn lẻ",
+        category: "Khảo thí & Chứng chỉ",
+        status: "Xu hướng & Nghiên cứu",
+        date: "03/12/2026 • 16:40",
+        effective_date: "Áp dụng từ khóa tuyển sinh 2026–2027",
+        point1: "Nhiều trường đại học lớn đẩy mạnh tổ chức thi nội bộ theo định dạng VSTEP hoặc liên kết khảo thí Aptis ESOL để kiểm soát chất lượng chuẩn đầu ra B1/B2.",
+        point2: "Giảm dần sự phụ thuộc vào việc nộp chứng chỉ quốc tế bên ngoài nhằm hạn chế rủi ro gian lận hồ sơ và giảm chi phí lệ phí thi cho sinh viên.",
+        point3: "Kết quả khảo thí được tích hợp trực tiếp vào hệ thống quản lý đào tạo để phân luồng lớp học tiếng Anh tăng cường ngay từ đầu khóa.",
+        impact: "Trung tâm ngoại ngữ các trường đại học cần nâng cấp ngân hàng đề thi chuẩn hóa và quy trình coi thi, chấm thi Speaking/Writing đồng bộ.",
+        audiences: ["Đại học & CĐ", "Học sinh & Sinh viên", "Giáo viên & Giảng viên"],
+        source1_name: "VnExpress Giáo dục",
+        source1_url: "https://vnexpress.net/giao-duc",
+        source2_name: "Báo Thanh Niên",
+        source2_url: "https://thanhnien.vn/giao-duc.htm"
+      },
+      {
+        id: "elt-03",
+        title: "Đề án nâng cao năng lực ngoại ngữ và từng bước đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học",
+        category: "Chính sách & Đề án",
+        status: "Chính thức ban hành",
+        date: "02/12/2026 • 14:20",
+        effective_date: "Giai đoạn 2026–2035",
+        point1: "Khuyến khích các cơ sở giáo dục phổ thông và đại học giảng dạy một số môn học (Toán, Khoa học, Tin học, chuyên ngành) bằng tiếng Anh (EMI/CLIL).",
+        point2: "Xây dựng hệ sinh thái sử dụng tiếng Anh ngoài giờ lên lớp thông qua câu lạc bộ, học liệu mở và giao lưu học thuật quốc tế.",
+        point3: "Thiết lập bộ tiêu chí đánh giá mức độ sẵn sàng của nhà trường theo 5 cấp độ từ cơ bản đến song ngữ toàn diện.",
+        impact: "Mở ra cơ hội phát triển nghề nghiệp lớn cho giáo viên các môn khoa học có năng lực tiếng Anh và giảng viên chuyên ngành dạy EMI.",
+        audiences: ["Phổ thông (THCS/THPT)", "Đại học & CĐ", "Giáo viên & Giảng viên"],
+        source1_name: "Báo Tuổi Trẻ",
+        source1_url: "https://tuoitre.vn/giao-duc.htm",
+        source2_name: "Chính phủ điện tử",
+        source2_url: "https://baochinhphu.vn"
+      },
+      {
+        id: "elt-04",
+        title: "Ứng dụng AI tạo sinh (GenAI) trong chấm điểm Speaking & Writing và thiết kế học liệu ngoại ngữ",
+        category: "Phương pháp & Công nghệ AI",
+        status: "Xu hướng & Nghiên cứu",
+        date: "02/12/2026 • 09:50",
+        effective_date: "Xu hướng năm học 2026–2027",
+        point1: "Các mô hình AI nhận diện giọng nói và chấm bài luận theo rubric CEFR/IELTS giúp rút ngắn 65% thời gian phản hồi lỗi ngữ pháp, từ vựng và phát âm cho người học.",
+        point2: "Giảng viên sử dụng GenAI để cá nhân hóa bài đọc theo trình độ (graded readers) và tạo tình huống đóng vai giao tiếp (AI roleplay) theo chuyên ngành.",
+        point3: "Khuyến nghị áp dụng mô hình 'Human-in-the-loop': AI hỗ trợ chấm sơ bộ và gợi ý sửa lỗi, giảng viên giữ vai trò đánh giá cuối cùng và phản hồi tư duy phản biện.",
+        impact: "Các khoa ngoại ngữ nên ban hành quy tắc liêm chính học thuật khi dùng AI và tập huấn kỹ năng thiết kế prompt sư phạm cho giảng viên.",
+        audiences: ["Đại học & CĐ", "Phổ thông (THCS/THPT)", "Giáo viên & Giảng viên"],
+        source1_name: "Tạp chí Khoa học Giáo dục VN",
+        source1_url: "https://vjes.vnies.edu.vn",
+        source2_name: "",
+        source2_url: ""
+      },
+      {
+        id: "elt-05",
+        title: "Quy định mới về bồi dưỡng năng lực sư phạm và chuẩn khung năng lực ngoại ngữ 6 bậc cho giáo viên",
+        category: "Đào tạo & Bồi dưỡng GV",
+        status: "Chính thức ban hành",
+        date: "01/12/2026 • 17:10",
+        effective_date: "Có hiệu lực từ 01/01/2027",
+        point1: "Chuẩn hóa chương trình bồi dưỡng thường xuyên kết hợp giữa nâng cao năng lực ngôn ngữ (B2/C1) và năng lực ứng dụng công nghệ số trong dạy học ngoại ngữ.",
+        point2: "Công nhận kết quả bồi dưỡng theo tín chỉ tích lũy tại các cơ sở đào tạo giáo viên chủ chốt để xét thăng hạng chức danh nghề nghiệp.",
+        point3: "Bổ sung học phần thực hành đánh giá năng lực giao tiếp thực tế và thiết kế kiểm tra đánh giá theo định hướng phát triển phẩm chất, năng lực.",
+        impact: "Giáo viên ngoại ngữ công lập có lộ trình rõ ràng hơn để tích lũy minh chứng chuyên môn phục vụ xét thăng hạng hạng II và hạng I.",
+        audiences: ["Giáo viên & Giảng viên", "Tiểu học & Mầm non", "Phổ thông (THCS/THPT)"],
+        source1_name: "Bộ Giáo dục & Đào tạo",
+        source1_url: "https://moet.gov.vn",
+        source2_name: "Báo Giáo dục & Thời đại",
+        source2_url: "https://giaoducthoidai.vn"
+      },
+      {
+        id: "elt-06",
+        title: "Dự thảo điều chỉnh quy định liên kết đào tạo và giảng dạy chương trình quốc tế tại các trường tư thục",
+        category: "Chính sách & Đề án",
+        status: "Dự thảo / Đề xuất",
+        date: "01/12/2026 • 10:30",
+        effective_date: "Đang lấy ý kiến góp ý đến 30/12/2026",
+        point1: "Siết chặt điều kiện thẩm định chương trình tích hợp quốc tế và yêu cầu giáo viên nước ngoài phải có chứng chỉ giảng dạy quốc tế (TESOL/CELTA) hợp lệ.",
+        point2: "Đề xuất quy định rõ tỷ lệ thời lượng giảng dạy bằng tiếng Việt đối với các môn khoa học xã hội và văn hóa dân tộc ở bậc tiểu học, THCS.",
+        point3: "Bổ sung điều khoản chuyển tiếp bảo vệ quyền lợi học tập liên tục cho học sinh đang theo học các chương trình song ngữ hiện hành.",
+        impact: "Các trường phổ thông tư thục và trung tâm liên kết cần rà soát hồ sơ pháp lý giáo viên nước ngoài và cấu trúc khung chương trình tích hợp.",
+        audiences: ["Tiểu học & Mầm non", "Phổ thông (THCS/THPT)", "Học sinh & Sinh viên"],
+        source1_name: "VnExpress Giáo dục",
+        source1_url: "https://vnexpress.net/giao-duc",
+        source2_name: "Báo Tiền Phong",
+        source2_url: "https://tienphong.vn/giao-duc/"
+      },
+      {
+        id: "elt-07",
+        title: "Các trường đại học khối kỹ thuật và kinh tế siết chặt điều kiện quy đổi chứng chỉ ngoại ngữ quốc tế trong tuyển sinh",
+        category: "Khảo thí & Chứng chỉ",
+        status: "Chính thức ban hành",
+        date: "30/11/2026 • 19:00",
+        effective_date: "Mùa tuyển sinh Đại học 2027",
+        point1: "Nâng mức điểm sàn quy đổi chứng chỉ IELTS (từ 5.5–6.0 trở lên) và yêu cầu chứng chỉ còn thời hạn tối thiểu 6 tháng tính đến ngày nộp hồ sơ.",
+        point2: "Nhiều trường dừng xét tuyển độc lập bằng chứng chỉ ngoại ngữ, chuyển sang kết hợp điểm chứng chỉ với điểm thi đánh giá tư duy hoặc điểm thi tốt nghiệp THPT.",
+        point3: "Bắt buộc xác thực trực tuyến (online verification) kết quả thi với đơn vị cấp chứng chỉ trước khi công nhận trúng tuyển chính thức.",
+        impact: "Học sinh THPT cần lên kế hoạch thi chứng chỉ sớm và tập trung cân bằng giữa ngoại ngữ với các môn nền tảng tổ hợp xét tuyển.",
+        audiences: ["Phổ thông (THCS/THPT)", "Đại học & CĐ", "Học sinh & Sinh viên"],
+        source1_name: "Báo Tuổi Trẻ",
+        source1_url: "https://tuoitre.vn/giao-duc.htm",
+        source2_name: "Báo Dân Trí",
+        source2_url: "https://dantri.com.vn/giao-duc.htm"
+      },
+      {
+        id: "elt-08",
+        title: "Tích hợp năng lực công dân toàn cầu (Global Citizenship) và giao tiếp liên văn hóa vào tiếng Anh tăng cường bậc Đại học",
+        category: "Chương trình & Giáo trình",
+        status: "Xu hướng & Nghiên cứu",
+        date: "29/11/2026 • 15:15",
+        effective_date: "Áp dụng trong cập nhật đề cương 2026",
+        point1: "Chuyển dịch mục tiêu dạy tiếng Anh đại học từ luyện kỹ năng làm bài thi thuần túy sang năng lực giao tiếp liên văn hóa (Intercultural Communicative Competence).",
+        point2: "Lồng ghép các chủ đề phát triển bền vững (SDGs), đạo đức số và làm việc nhóm đa quốc gia vào dự án cuối kỳ (Project-based Learning).",
+        point3: "Đánh giá sinh viên thông qua hồ sơ năng lực (e-Portfolio) và thuyết trình giải quyết vấn đề thực tiễn bằng tiếng Anh.",
+        impact: "Giảng viên tiếng Anh không chuyên có cơ sở đổi mới hình thức kiểm tra giữa kỳ/cuối kỳ, giảm áp lực thi trắc nghiệm truyền thống.",
+        audiences: ["Đại học & CĐ", "Giáo viên & Giảng viên", "Học sinh & Sinh viên"],
+        source1_name: "Hội thảo Quốc tế VietTESOL",
+        source1_url: "https://viettesol.org.vn",
+        source2_name: "",
+        source2_url: ""
+      }
+    ];
+
+    // =========================================================================
+    // 3. APPLICATION STATE & STORAGE KEYS
+    // =========================================================================
+    const STORAGE_KEYS = {
+      SHEET_URL: "elt_digest_google_sheet_csv_url_v1",
+      CACHED_ITEMS: "elt_digest_cached_items_v1",
+      CUSTOM_ITEMS: "elt_digest_custom_local_items_v1",
+      LAST_UPDATED: "elt_digest_last_updated_v1"
+    };
+
+    let appState = {
+      items: [],
+      searchQuery: "",
+      selectedCategory: "all",
+      selectedAudience: "all",
+      selectedStatus: "all",
+      sheetUrl: localStorage.getItem(STORAGE_KEYS.SHEET_URL) || ""
+    };
+
+    // =========================================================================
+    // 4. ROCK-SOLID CSV PARSER & GENERATOR (HANDLES QUOTES, COMMAS, NEWLINES)
+    // =========================================================================
+    function parseCSV(text) {
+      const rows = [];
+      let currentRow = [];
+      let currentField = "";
+      let inQuotes = false;
+
+      // Normalize line endings and strip UTF-8 BOM if present
+      const cleanText = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+
+      for (let i = 0; i < cleanText.length; i++) {
+        const char = cleanText[i];
+        const nextChar = cleanText[i + 1];
+
+        if (inQuotes) {
+          if (char === '"' && nextChar === '"') {
+            currentField += '"';
+            i++; // Skip escaped quote
+          } else if (char === '"') {
+            inQuotes = false;
+          } else {
+            currentField += char;
+          }
+        } else {
+          if (char === '"') {
+            inQuotes = true;
+          } else if (char === ",") {
+            currentRow.push(currentField.trim());
+            currentField = "";
+          } else if (char === "\n") {
+            currentRow.push(currentField.trim());
+            if (currentRow.some(cell => cell !== "")) {
+              rows.push(currentRow);
+            }
+            currentRow = [];
+            currentField = "";
+          } else {
+            currentField += char;
+          }
+        }
+      }
+
+      // Flush final field/row
+      if (currentField !== "" || currentRow.length > 0) {
+        currentRow.push(currentField.trim());
+        if (currentRow.some(cell => cell !== "")) {
+          rows.push(currentRow);
+        }
+      }
+
+      if (rows.length < 2) return [];
+
+      const headers = rows[0].map(h => h.toLowerCase().trim());
+      const mappedItems = [];
+
+      for (let r = 1; r < rows.length; r++) {
+        const row = rows[r];
+        const obj = {};
+        headers.forEach((header, idx) => {
+          obj[header] = row[idx] !== undefined ? row[idx] : "";
+        });
+
+        // Skip rows without a title
+        if (!obj.title) continue;
+
+        const audiencesList = obj.audiences
+          ? obj.audiences.split(/[,;|]/).map(s => s.trim()).filter(Boolean)
+          : ["Đại học & CĐ"];
+
+        mappedItems.push({
+          id: obj.id || `sheet-row-${r}`,
+          title: obj.title,
+          category: obj.category || "Chính sách & Đề án",
+          status: obj.status || "Chính thức ban hành",
+          date: obj.date || formatCurrentTimestamp(),
+          effective_date: obj.effective_date || "",
+          point1: obj.point1 || "Đang cập nhật nội dung chi tiết ý 1.",
+          point2: obj.point2 || "Đang cập nhật nội dung chi tiết ý 2.",
+          point3: obj.point3 || "Đang cập nhật nội dung chi tiết ý 3.",
+          impact: obj.impact || "Theo dõi văn bản hướng dẫn cụ thể từ cơ quan quản lý.",
+          audiences: audiencesList,
+          source1_name: obj.source1_name || "",
+          source1_url: obj.source1_url || "",
+          source2_name: obj.source2_name || "",
+          source2_url: obj.source2_url || ""
+        });
+      }
+
+      return mappedItems;
+    }
+
+    function escapeCsvField(value) {
+      const str = String(value ?? "");
+      if (str.includes('"') || str.includes(",") || str.includes("\n")) {
+        return `"${str.replace(/"/g, '""')}"`;
+      }
+      return str;
+    }
+
+    function downloadCsvTemplate() {
+      const headers = [
+        "id", "title", "category", "status", "date", "effective_date",
+        "point1", "point2", "point3", "impact", "audiences",
+        "source1_name", "source1_url", "source2_name", "source2_url"
+      ];
+
+      const csvLines = [headers.join(",")];
+      DEMO_DIGEST_ITEMS.forEach(item => {
+        const row = [
+          item.id,
+          item.title,
+          item.category,
+          item.status,
+          item.date,
+          item.effective_date,
+          item.point1,
+          item.point2,
+          item.point3,
+          item.impact,
+          item.audiences.join(", "),
+          item.source1_name,
+          item.source1_url,
+          item.source2_name,
+          item.source2_url
+        ].map(escapeCsvField);
+        csvLines.push(row.join(","));
+      });
+
+      // Add UTF-8 BOM so Excel & Google Sheets open Vietnamese characters cleanly
+      const bom = "\uFEFF";
+      const blob = new Blob([bom + csvLines.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Mau_Diem_Tin_Ngoai_Ngu_Google_Sheets.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast("Đã tải file mẫu CSV chuẩn cho Google Sheets!");
+    }
+
+    // =========================================================================
+    // 5. GOOGLE SHEETS CONNECTION & DATA LOADING
+    // =========================================================================
+    async function fetchSheetItems(url) {
+      const response = await fetch(url, { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}: Không thể truy cập đường dẫn CSV.`);
+      }
+      const csvText = await response.text();
+      // Check if Google returned an HTML login page instead of CSV
+      if (csvText.trim().startsWith("<!DOCTYPE html") || csvText.includes("<html")) {
+        throw new Error("Đường dẫn trả về trang HTML thay vì CSV. Hãy đảm bảo bạn đã chọn 'Xuất bản lên web' dưới định dạng CSV.");
+      }
+      const parsed = parseCSV(csvText);
+      if (parsed.length === 0) {
+        throw new Error("Không đọc được dòng dữ liệu nào. Vui lòng kiểm tra hàng tiêu đề cột (title, point1, point2, point3...).");
+      }
+      return parsed;
+    }
+
+    async function connectGoogleSheet() {
+      const inputEl = document.getElementById("sheet-csv-url");
+      const feedbackEl = document.getElementById("sheets-feedback");
+      const btnSave = document.getElementById("btn-save-sheet");
+      const rawUrl = inputEl.value.trim();
+
+      if (!rawUrl) {
+        showSheetsFeedback("Vui lòng dán đường dẫn CSV đã xuất bản từ Google Sheets.", "error");
+        return;
+      }
+
+      btnSave.disabled = true;
+      btnSave.textContent = "Đang kiểm tra kết nối...";
+      feedbackEl.classList.add("hidden");
+
+      try {
+        const items = await fetchSheetItems(rawUrl);
+        appState.sheetUrl = rawUrl;
+        localStorage.setItem(STORAGE_KEYS.SHEET_URL, rawUrl);
+        localStorage.setItem(STORAGE_KEYS.CACHED_ITEMS, JSON.stringify(items));
+        const nowStr = formatCurrentTimestamp();
+        localStorage.setItem(STORAGE_KEYS.LAST_UPDATED, nowStr);
+
+        mergeAndRenderItems(items, nowStr);
+        updateConnectionUI(true);
+        showSheetsFeedback(`Kết nối thành công! Đã tải ${items.length} bản tin từ Google Sheets.`, "success");
+        showToast(`Đã đồng bộ ${items.length} bản tin từ Google Sheets!`);
+
+        setTimeout(() => {
+          closeModal("modal-sheets-config");
+        }, 900);
+      } catch (err) {
+        showSheetsFeedback(err.message || "Lỗi kết nối Google Sheets.", "error");
+      } finally {
+        btnSave.disabled = false;
+        btnSave.textContent = "Kiểm tra & Lưu kết nối";
+      }
+    }
+
+    async function refreshFromGoogleSheets() {
+      if (!appState.sheetUrl) return;
+      const icon = document.getElementById("refresh-icon");
+      icon.classList.add("animate-spin");
+
+      try {
+        const items = await fetchSheetItems(appState.sheetUrl);
+        localStorage.setItem(STORAGE_KEYS.CACHED_ITEMS, JSON.stringify(items));
+        const nowStr = formatCurrentTimestamp();
+        localStorage.setItem(STORAGE_KEYS.LAST_UPDATED, nowStr);
+        mergeAndRenderItems(items, nowStr);
+        updateConnectionUI(true);
+        showToast(`Đã cập nhật ${items.length} bản tin mới nhất!`);
+      } catch (err) {
+        showToast("Lỗi làm mới dữ liệu: " + err.message);
+      } finally {
+        setTimeout(() => icon.classList.remove("animate-spin"), 400);
+      }
+    }
+
+    function resetToDemoData() {
+      localStorage.removeItem(STORAGE_KEYS.SHEET_URL);
+      localStorage.removeItem(STORAGE_KEYS.CACHED_ITEMS);
+      appState.sheetUrl = "";
+      document.getElementById("sheet-csv-url").value = "";
+      mergeAndRenderItems(DEMO_DIGEST_ITEMS, "08:20 — 04/12/2026");
+      updateConnectionUI(false);
+      showSheetsFeedback("Đã khôi phục về 8 bản tin mẫu mặc định.", "success");
+      showToast("Đã chuyển sang dữ liệu mẫu mặc định");
+    }
+
+    function showSheetsFeedback(msg, type) {
+      const el = document.getElementById("sheets-feedback");
+      el.classList.remove("hidden", "bg-emerald-50", "text-emerald-800", "border-emerald-200", "bg-rose-50", "text-rose-800", "border-rose-200");
+      el.classList.add("border");
+      if (type === "success") {
+        el.classList.add("bg-emerald-50", "text-emerald-800", "border-emerald-200");
+      } else {
+        el.classList.add("bg-rose-50", "text-rose-800", "border-rose-200");
+      }
+      el.textContent = msg;
+    }
+
+    function updateConnectionUI(isConnected) {
+      const dot = document.getElementById("status-dot");
+      const text = document.getElementById("status-text");
+      const badge = document.getElementById("source-status-badge");
+      const refreshBtn = document.getElementById("btn-refresh-sheet");
+
+      if (isConnected) {
+        dot.className = "w-2 h-2 rounded-full bg-[#0f9d58]";
+        text.textContent = "Đã kết nối Google Sheets";
+        badge.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200";
+        refreshBtn.classList.remove("hidden");
+      } else {
+        dot.className = "w-2 h-2 rounded-full bg-[#f4b400]";
+        text.textContent = "Dữ liệu mẫu (Sẵn sàng kết nối Sheets)";
+        badge.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200";
+        refreshBtn.classList.add("hidden");
+      }
+    }
+
+    function mergeAndRenderItems(baseItems, updatedTimestamp) {
+      const localCustom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_ITEMS) || "[]");
+      appState.items = [...localCustom, ...baseItems];
+      if (updatedTimestamp) {
+        document.getElementById("last-updated-time").textContent = updatedTimestamp;
+      }
+      renderCards();
+    }
+
+    // =========================================================================
+    // 6. QUICK ADD & CSV ROW BUILDER
+    // =========================================================================
+    function getQuickAddFormObject() {
+      const form = document.getElementById("quick-add-form");
+      const fd = new FormData(form);
+      const audiencesRaw = (fd.get("audiences") || "").toString();
+      const audiences = audiencesRaw.split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+
+      return {
+        id: "tin-" + Date.now().toString().slice(-5),
+        title: (fd.get("title") || "").toString().trim(),
+        category: (fd.get("category") || "Chính sách & Đề án").toString(),
+        status: (fd.get("status") || "Chính thức ban hành").toString(),
+        date: formatCurrentTimestamp(),
+        effective_date: (fd.get("effective_date") || "").toString().trim(),
+        point1: (fd.get("point1") || "").toString().trim(),
+        point2: (fd.get("point2") || "").toString().trim(),
+        point3: (fd.get("point3") || "").toString().trim(),
+        impact: (fd.get("impact") || "").toString().trim(),
+        audiences: audiences.length > 0 ? audiences : ["Đại học & CĐ"],
+        source1_name: (fd.get("source1_name") || "").toString().trim(),
+        source1_url: (fd.get("source1_url") || "").toString().trim(),
+        source2_name: "",
+        source2_url: ""
+      };
+    }
+
+    function handleQuickAddSubmit(e) {
+      e.preventDefault();
+      const newItem = getQuickAddFormObject();
+      if (!newItem.title) return;
+
+      const existingCustom = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_ITEMS) || "[]");
+      existingCustom.unshift(newItem);
+      localStorage.setItem(STORAGE_KEYS.CUSTOM_ITEMS, JSON.stringify(existingCustom));
+
+      appState.items.unshift(newItem);
+      document.getElementById("last-updated-time").textContent = formatCurrentTimestamp();
+      renderCards();
+
+      e.target.reset();
+      closeModal("modal-quick-add");
+      showToast("Đã thêm bản tin mới lên đầu trang!");
+    }
+
+    function copyQuickAddAsCsvRow() {
+      const item = getQuickAddFormObject();
+      if (!item.title) {
+        showToast("Vui lòng nhập ít nhất Tiêu đề bản tin trước khi sao chép!");
+        return;
+      }
+      // Tab-separated values (TSV) paste cleanly into separate columns in Google Sheets!
+      const tsvRow = [
+        item.id,
+        item.title,
+        item.category,
+        item.status,
+        item.date,
+        item.effective_date,
+        item.point1,
+        item.point2,
+        item.point3,
+        item.impact,
+        item.audiences.join(", "),
+        item.source1_name,
+        item.source1_url,
+        item.source2_name,
+        item.source2_url
+      ].map(v => String(v || "").replace(/\t|\n/g, " ")).join("\t");
+
+      copyTextToClipboard(tsvRow, "Đã sao chép dòng chuẩn! Bạn có thể dán (Ctrl+V) trực tiếp vào hàng mới trên Google Sheets.");
+    }
+
+    // =========================================================================
+    // 7. FILTERING & RENDERING UI CARDS
+    // =========================================================================
+    function getStatusBadgeStyles(status) {
+      if (status === "Chính thức ban hành") {
+        return {
+          wrapper: "bg-emerald-50 text-emerald-800 border-emerald-200",
+          dot: "bg-[#0f9d58]"
+        };
+      }
+      if (status === "Dự thảo / Đề xuất") {
+        return {
+          wrapper: "bg-amber-50 text-amber-800 border-amber-200",
+          dot: "bg-[#f4b400]"
+        };
+      }
+      return {
+        wrapper: "bg-blue-50 text-[#1a73e8] border-blue-200",
+        dot: "bg-[#1a73e8]"
+      };
+    }
+
+    function renderCards() {
+      const grid = document.getElementById("cards-grid");
+      const emptyState = document.getElementById("empty-state");
+      const q = appState.searchQuery.toLowerCase().trim();
+
+      const filtered = appState.items.filter(item => {
+        const matchCategory = appState.selectedCategory === "all" || item.category === appState.selectedCategory;
+        const matchStatus = appState.selectedStatus === "all" || item.status === appState.selectedStatus;
+        const matchAudience = appState.selectedAudience === "all" ||
+          (Array.isArray(item.audiences) && item.audiences.some(a => a.toLowerCase() === appState.selectedAudience.toLowerCase()));
+
+        if (!matchCategory || !matchStatus || !matchAudience) return false;
+
+        if (!q) return true;
+
+        const searchableText = [
+          item.title,
+          item.category,
+          item.status,
+          item.point1,
+          item.point2,
+          item.point3,
+          item.impact,
+          item.effective_date,
+          ...(item.audiences || [])
+        ].join(" ").toLowerCase();
+
+        return searchableText.includes(q);
+      });
+
+      document.getElementById("visible-count").textContent = filtered.length;
+      document.getElementById("total-count").textContent = appState.items.length;
+
+      // Toggle reset filters button visibility
+      const hasActiveFilters = q !== "" || appState.selectedCategory !== "all" || appState.selectedAudience !== "all" || appState.selectedStatus !== "all";
+      const resetBtn = document.getElementById("btn-reset-filters");
+      if (hasActiveFilters) {
+        resetBtn.classList.remove("hidden");
+      } else {
+        resetBtn.classList.add("hidden");
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      grid.innerHTML = filtered.map(item => {
+        const st = getStatusBadgeStyles(item.status);
+        const safeId = escapeHtml(item.id);
+
+        const effectiveHtml = item.effective_date
+          ? `<div class="inline-flex items-center gap-1 text-xs font-medium text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg">
+               <svg class="w-3.5 h-3.5 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                 <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                 <line x1="16" y1="2" x2="16" y2="6"></line>
+                 <line x1="8" y1="2" x2="8" y2="6"></line>
+                 <line x1="3" y1="10" x2="21" y2="10"></line>
+               </svg>
+               <span>Áp dụng: <strong class="text-slate-800">${escapeHtml(item.effective_date)}</strong></span>
+             </div>`
+          : "";
+
+        const audiencesHtml = (item.audiences || []).map(aud =>
+          `<button onclick="quickFilterAudience('${escapeHtml(aud)}')"
+            class="text-xs font-medium text-slate-600 hover:text-[#1a73e8] bg-slate-100 hover:bg-blue-50 px-2.5 py-1 rounded-lg transition cursor-pointer">
+            #${escapeHtml(aud)}
+          </button>`
+        ).join("");
+
+        const source1Html = item.source1_name
+          ? (item.source1_url
+              ? `<a href="${escapeHtml(item.source1_url)}" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 text-xs font-semibold text-[#1a73e8] hover:underline">
+                   <span>Đọc bài gốc (${escapeHtml(item.source1_name)})</span>
+                   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                     <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                   </svg>
+                 </a>`
+              : `<span class="text-xs font-medium text-slate-500">Nguồn: ${escapeHtml(item.source1_name)}</span>`)
+          : "";
+
+        const source2Html = item.source2_name && item.source2_url
+          ? `<a href="${escapeHtml(item.source2_url)}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-[#1a73e8] hover:underline">
+               <span>• ${escapeHtml(item.source2_name)}</span>
+             </a>`
+          : "";
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 flex flex-col justify-between card-hover">
+            <div>
+              <!-- Top Metadata Row -->
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border ${st.wrapper}">
+                    <span class="w-1.5 h-1.5 rounded-full ${st.dot}"></span>
+                    ${escapeHtml(item.status)}
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+                    ${escapeHtml(item.category)}
+                  </span>
+                </div>
+                <span class="text-xs text-slate-400 font-medium">${escapeHtml(item.date)}</span>
+              </div>
+
+              <!-- Headline -->
+              <h2 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-3">
+                ${escapeHtml(item.title)}
+              </h2>
+
+              <!-- Effective Date Pill (if present) -->
+              ${effectiveHtml ? `<div class="mb-4">${effectiveHtml}</div>` : ""}
+
+              <!-- 3 Key Takeaways -->
+              <div class="mb-4">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2.5">
+                  Tóm tắt cốt lõi (3 điểm chính)
+                </div>
+                <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-blue-50 text-[#1a73e8] border border-blue-200 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                    <span>${escapeHtml(item.point1)}</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-blue-50 text-[#1a73e8] border border-blue-200 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                    <span>${escapeHtml(item.point2)}</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="w-5 h-5 rounded-full bg-blue-50 text-[#1a73e8] border border-blue-200 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                    <span>${escapeHtml(item.point3)}</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Practical Impact Callout -->
+              <div class="bg-amber-50/70 border-l-4 border-[#f4b400] rounded-r-xl p-3.5 mb-4">
+                <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                  <strong class="font-bold text-slate-900">Ý nghĩa thực tế:</strong> ${escapeHtml(item.impact)}
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Footer: Audiences + Sources + Copy Button -->
+            <div class="pt-3.5 border-t border-slate-100 space-y-3">
+              <div class="flex flex-wrap gap-1.5">
+                ${audiencesHtml}
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  ${source1Html}
+                  ${source2Html}
+                </div>
+
+                <button onclick="copyDigestCard('${safeId}')"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200/80 transition cursor-pointer">
+                  <svg class="w-3.5 h-3.5 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2" />
+                  </svg>
+                  <span>Sao chép tóm tắt</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 8. FILTER HANDLERS & CLIPBOARD / MODAL HELPERS
+    // =========================================================================
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      appState.searchQuery = e.target.value;
+      const clearBtn = document.getElementById("clear-search-btn");
+      if (appState.searchQuery) {
+        clearBtn.classList.remove("hidden");
+      } else {
+        clearBtn.classList.add("hidden");
+      }
+      renderCards();
+    });
+
+    document.getElementById("filter-category").addEventListener("change", (e) => {
+      appState.selectedCategory = e.target.value;
+      renderCards();
+    });
+
+    document.getElementById("filter-audience").addEventListener("change", (e) => {
+      appState.selectedAudience = e.target.value;
+      renderCards();
+    });
+
+    function clearSearch() {
+      const input = document.getElementById("search-input");
+      input.value = "";
+      appState.searchQuery = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      renderCards();
+    }
+
+    function setStatusFilter(status) {
+      appState.selectedStatus = status;
+      const pills = document.querySelectorAll(".status-pill");
+      pills.forEach(btn => {
+        const s = btn.getAttribute("data-status");
+        if (s === status) {
+          btn.classList.add("ring-2", "ring-offset-1", "ring-slate-400");
+        } else {
+          btn.classList.remove("ring-2", "ring-offset-1", "ring-slate-400");
+        }
+      });
+      renderCards();
+    }
+
+    function quickFilterAudience(aud) {
+      const select = document.getElementById("filter-audience");
+      const options = Array.from(select.options).map(o => o.value);
+      if (options.includes(aud)) {
+        select.value = aud;
+        appState.selectedAudience = aud;
+      } else {
+        document.getElementById("search-input").value = aud;
+        appState.searchQuery = aud;
+        document.getElementById("clear-search-btn").classList.remove("hidden");
+      }
+      renderCards();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetAllFilters() {
+      appState.searchQuery = "";
+      appState.selectedCategory = "all";
+      appState.selectedAudience = "all";
+      appState.selectedStatus = "all";
+
+      document.getElementById("search-input").value = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      document.getElementById("filter-category").value = "all";
+      document.getElementById("filter-audience").value = "all";
+
+      document.querySelectorAll(".status-pill").forEach(btn => {
+        btn.classList.remove("ring-2", "ring-offset-1", "ring-slate-400");
+      });
+
+      renderCards();
+    }
+
+    function copyDigestCard(id) {
+      const item = appState.items.find(i => i.id === id);
+      if (!item) return;
+
+      const formatted = [
+        `📌 [${item.status.toUpperCase()}] ${item.title}`,
+        item.effective_date ? `🗓 Thời điểm áp dụng: ${item.effective_date}` : "",
+        `1️⃣ ${item.point1}`,
+        `2️⃣ ${item.point2}`,
+        `3️⃣ ${item.point3}`,
+        `💡 Ý nghĩa thực tế: ${item.impact}`,
+        item.source1_url ? `🔗 Nguồn (${item.source1_name}): ${item.source1_url}` : ""
+      ].filter(Boolean).join("\n");
+
+      copyTextToClipboard(formatted, "Đã sao chép bản tóm tắt chuẩn để gửi Zalo / Email!");
+    }
+
+    function copyTextToClipboard(text, successMessage) {
+      try {
+        const helper = document.getElementById("clipboard-helper");
+        helper.value = text;
+        helper.select();
+        helper.setSelectionRange(0, 99999);
+        document.execCommand("copy");
+        showToast(successMessage);
+      } catch (err) {
+        showToast("Không thể tự động sao chép trên trình duyệt này.");
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      const msgEl = document.getElementById("toast-message");
+      msgEl.textContent = msg;
+
+      toast.classList.remove("translate-y-20", "opacity-0");
+      toast.classList.add("translate-y-0", "opacity-100");
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("translate-y-0", "opacity-100");
+        toast.classList.add("translate-y-20", "opacity-0");
+      }, 3200);
+    }
+
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) modal.classList.remove("hidden");
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) modal.classList.add("hidden");
+    }
+
+    // Close modals when clicking backdrop
+    ["modal-sheets-config", "modal-quick-add", "modal-pwa-guide"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener("click", (e) => {
+          if (e.target === el) closeModal(id);
+        });
+      }
+    });
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function formatCurrentTimestamp() {
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, "0");
+      const min = String(now.getMinutes()).padStart(2, "0");
+      const dd = String(now.getDate()).padStart(2, "0");
+      const mm = String(now.getMonth() + 1).padStart(2, "0");
+      const yyyy = now.getFullYear();
+      return `${hh}:${min} — ${dd}/${mm}/${yyyy}`;
+    }
+
+    // =========================================================================
+    // 9. BOOTSTRAP ON LOAD
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", async () => {
+      if (appState.sheetUrl) {
+        document.getElementById("sheet-csv-url").value = appState.sheetUrl;
+        updateConnectionUI(true);
+
+        // Render cached items immediately for zero-latency UX, then fetch live update
+        const cached = JSON.parse(localStorage.getItem(STORAGE_KEYS.CACHED_ITEMS) || "null");
+        const savedTime = localStorage.getItem(STORAGE_KEYS.LAST_UPDATED) || formatCurrentTimestamp();
+        if (cached && Array.isArray(cached) && cached.length > 0) {
+          mergeAndRenderItems(cached, savedTime);
+        } else {
+          mergeAndRenderItems(DEMO_DIGEST_ITEMS, savedTime);
+        }
+
+        try {
+          const freshItems = await fetchSheetItems(appState.sheetUrl);
+          localStorage.setItem(STORAGE_KEYS.CACHED_ITEMS, JSON.stringify(freshItems));
+          const nowStr = formatCurrentTimestamp();
+          localStorage.setItem(STORAGE_KEYS.LAST_UPDATED, nowStr);
+          mergeAndRenderItems(freshItems, nowStr);
+        } catch (err) {
+          console.warn("Sử dụng dữ liệu bộ nhớ đệm do chưa tải được Google Sheets:", err);
+        }
+      } else {
+        updateConnectionUI(false);
+        mergeAndRenderItems(DEMO_DIGEST_ITEMS, "08:20 — 04/12/2026");
+      }
+    });
+  </script>
+</body>
+</html>
